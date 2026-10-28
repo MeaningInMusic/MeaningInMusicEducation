@@ -1,0 +1,11 @@
+# Admin login lives here. Never commit it (see api/config.example.php)
+api/config.php
+
+# Full-size originals; the site uses the resized copies in images/
+Website Images/
+
+# Files the admin page writes on the live server
+uploads/
+data/*.tmp
+
+.DS_Store
