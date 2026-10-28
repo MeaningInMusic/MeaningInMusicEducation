@@ -1,5 +1,5 @@
-const MIM_API = "api/instruments.php";
-const MIM_SITE_API = "api/site.php";
+const MIM_API = "instruments.php";
+const MIM_SITE_API = "site.php";
 const MIM_STORAGE_KEY = "mim_instruments"; // local fallback only
 const MIM_EMAIL_KEY = "mim_admin_email"; // session-only admin login
 const MIM_PASSWORD_KEY = "mim_admin_pass"; // session-only admin login
@@ -7,7 +7,7 @@ const MIM_CONDITION_CLASS = { Good: "condition-good", Fair: "condition-fair", Gr
 
 let MIM_MODE = null; // "server" | "local", detected once
 
-// Default catalog seeded on first run (server data/instruments.json lists the same items).
+// Default catalog seeded on first run (server instruments.json lists the same items).
 const MIM_SEEDS = [
   {
     id: "seed_violin",

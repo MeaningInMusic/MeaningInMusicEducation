@@ -1,14 +1,14 @@
 <?php
 // Meaning in Music — instrument listings API (GET + POST actions).
-// Listings are stored in ../data/instruments.json; photos go to ../uploads/.
+// Listings are stored in instruments.json; photos are saved alongside it as upload-*.
 
 header('Content-Type: application/json; charset=utf-8');
 
 require __DIR__ . '/config.php';
 
-$dataFile = __DIR__ . '/../data/instruments.json';
-$uploadDir = __DIR__ . '/../uploads/';
-$uploadBase = 'uploads/';
+$dataFile = __DIR__ . '/instruments.json';
+$uploadDir = __DIR__ . '/';
+$uploadBase = 'upload-';
 
 function readItems($file) {
     if (!file_exists($file)) {
@@ -139,8 +139,8 @@ function deleteOldUploads($oldImages, $newImages, $base) {
         if (!is_string($old)) {
             continue;
         }
-        if (strpos($old, $base) === 0 && !in_array($old, $newImages, true)) {
-            $file = __DIR__ . '/../' . $old;
+        if (strpos($old, $base) === 0 && basename($old) === $old && !in_array($old, $newImages, true)) {
+            $file = __DIR__ . '/' . $old;
             if (file_exists($file)) {
                 @unlink($file);
             }

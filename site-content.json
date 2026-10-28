@@ -30,7 +30,7 @@
             "section": "Hero",
             "label": "Hero img",
             "type": "image",
-            "value": "images/spring-concert.jpg"
+            "value": "spring-concert.jpg"
         },
         {
             "key": "home_hero_credit",
@@ -142,7 +142,7 @@
             "section": "About",
             "label": "About img",
             "type": "image",
-            "value": "images/team-group.jpg"
+            "value": "team-group.jpg"
         },
         {
             "key": "home_about_credit",
@@ -238,7 +238,7 @@
             "section": "Photo strip",
             "label": "Strip img1",
             "type": "image",
-            "value": "images/outdoor-concert.jpg"
+            "value": "outdoor-concert.jpg"
         },
         {
             "key": "home_strip_img2",
@@ -246,7 +246,7 @@
             "section": "Photo strip",
             "label": "Strip img2",
             "type": "image",
-            "value": "images/guitar-together.jpg"
+            "value": "guitar-together.jpg"
         },
         {
             "key": "home_strip_img3",
@@ -254,7 +254,7 @@
             "section": "Photo strip",
             "label": "Strip img3",
             "type": "image",
-            "value": "images/program-orchestra.jpg"
+            "value": "program-orchestra.jpg"
         },
         {
             "key": "home_strip_credit",
@@ -422,7 +422,7 @@
             "section": "Teachers",
             "label": "Teachers img",
             "type": "image",
-            "value": "images/program-chamber.jpg"
+            "value": "program-chamber.jpg"
         },
         {
             "key": "home_teachers_credit",
@@ -678,7 +678,7 @@
             "section": "Our story",
             "label": "Photo",
             "type": "image",
-            "value": "images/program-group-2026.jpg"
+            "value": "program-group-2026.jpg"
         },
         {
             "key": "abt_story_credit",
@@ -718,7 +718,7 @@
             "section": "What a lesson does",
             "label": "Why img",
             "type": "image",
-            "value": "images/guitar-together.jpg"
+            "value": "guitar-together.jpg"
         },
         {
             "key": "abt_why_credit",
@@ -806,7 +806,7 @@
             "section": "Where the money goes",
             "label": "Photo",
             "type": "image",
-            "value": "images/program-orchestra.jpg"
+            "value": "program-orchestra.jpg"
         },
         {
             "key": "abt_funds_credit",
@@ -1006,7 +1006,7 @@
             "section": "Leadership",
             "label": "Luca — photo",
             "type": "image",
-            "value": "images/luca-mazo.png"
+            "value": "luca-mazo.png"
         },
         {
             "key": "team_luca_name",
@@ -1038,7 +1038,7 @@
             "section": "Leadership",
             "label": "Lilian — photo",
             "type": "image",
-            "value": "images/lilian-zhang.png"
+            "value": "lilian-zhang.png"
         },
         {
             "key": "team_lilian_name",
@@ -1070,7 +1070,7 @@
             "section": "Leadership",
             "label": "Henry — photo",
             "type": "image",
-            "value": "images/henry-dhanalal.jpg"
+            "value": "henry-dhanalal.jpg"
         },
         {
             "key": "team_henry_name",
@@ -1102,7 +1102,7 @@
             "section": "Instructors",
             "label": "Inst img",
             "type": "image",
-            "value": "images/program-chamber.jpg"
+            "value": "program-chamber.jpg"
         },
         {
             "key": "team_inst_credit",
@@ -1190,7 +1190,7 @@
             "section": "Sidebar",
             "label": "Img",
             "type": "image",
-            "value": "images/outdoor-concert.jpg"
+            "value": "outdoor-concert.jpg"
         },
         {
             "key": "app_img_credit",
@@ -1742,7 +1742,7 @@
             "section": "General",
             "label": "Roots img",
             "type": "image",
-            "value": "images/roots-campus-2.jpg"
+            "value": "roots-campus-2.jpg"
         },
         {
             "key": "abt_roots_credit",

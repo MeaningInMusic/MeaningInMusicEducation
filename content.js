@@ -2,7 +2,7 @@
 // Elements with data-site-text="key" get their text replaced (only when the
 // saved value differs from the current text, so untouched formatting stays
 // intact). Elements with data-site-img="key" get their src swapped.
-// Falls back from the PHP API to the static data/site-content.json file.
+// Falls back from the PHP API to the static site-content.json file.
 
 (function () {
   function esc(s) {
@@ -54,7 +54,7 @@
 
   function go() {
     if (!document.querySelector("[data-site-text],[data-site-img]")) return;
-    load(["api/site.php?get=1", "data/site-content.json"], 0);
+    load(["site.php?get=1", "site-content.json"], 0);
   }
 
   if (document.readyState === "loading") {

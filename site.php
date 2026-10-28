@@ -1,17 +1,17 @@
 <?php
 // Meaning in Music — editable site text & images API.
-// GET  ?get=1  -> public JSON of every editable field (data/site-content.json).
+// GET  ?get=1  -> public JSON of every editable field (site-content.json).
 // POST          -> admin auth required; saves field values. data:image/values are
-//                  written to uploads/site/ and stored as a relative path.
+//                  saved alongside it as upload-site-* and stored as a relative path.
 
 header('Content-Type: application/json; charset=utf-8');
 header('Cache-Control: no-store');
 
 require __DIR__ . '/config.php';
 
-$contentFile = __DIR__ . '/../data/site-content.json';
-$uploadDir   = __DIR__ . '/../uploads/site/';
-$uploadBase  = 'uploads/site/';
+$contentFile = __DIR__ . '/site-content.json';
+$uploadDir   = __DIR__ . '/';
+$uploadBase  = 'upload-site-';
 
 function readContent($file) {
     if (!file_exists($file)) {

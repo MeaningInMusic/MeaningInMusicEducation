@@ -1,0 +1,9 @@
+# Keep data files and the admin password file from being downloaded directly.
+<FilesMatch "^(config\.php|instruments\.json|site-content\.json|.*\.gs)$">
+Require all denied
+</FilesMatch>
+
+# Uploaded photos are images only; never run scripts named like uploads.
+<FilesMatch "^upload-.*\.(php|php5|phtml|pl|py|cgi|sh)$">
+Require all denied
+</FilesMatch>
