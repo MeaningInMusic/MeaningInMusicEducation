@@ -269,7 +269,7 @@ function mimCardHTML(it) {
     ? '<div class="catalog-meta">' + metaBits.join(" &middot; ") + "</div>"
     : "";
   return (
-    '<a class="card instrument-card catalog-card reveal" href="instrument.html?id=' +
+    '<a class="card instrument-card catalog-card reveal" href="instrument?id=' +
     encodeURIComponent(it.id) +
     '">' +
     thumb +
@@ -342,10 +342,10 @@ function mimDetailHTML(it) {
     details +
     notes +
     '<div style="margin-top:26px;display:flex;gap:12px;flex-wrap:wrap">' +
-    '<a href="instruments.html#apply" class="btn btn-primary">' +
+    '<a href="instruments#apply" class="btn btn-primary">' +
     '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>' +
     "Apply to rent this instrument</a>" +
-    '<a href="instruments.html" class="btn btn-ghost">Browse all instruments</a>' +
+    '<a href="instruments" class="btn btn-ghost">Browse all instruments</a>' +
     "</div>" +
     "</div>" +
     "</div>" +

@@ -1,3 +1,26 @@
+# Clean URLs: /home, /team, /about-us, etc. instead of *.html.
+Options -MultiViews
+RewriteEngine On
+
+# Canonical form has no trailing slash (keeps relative asset links working).
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.+)/$ /$1 [R=301,L]
+
+# Redirect old *.html URLs to their clean equivalents. THE_REQUEST guard keeps
+# internally rewritten requests from looping back into a redirect.
+RewriteCond %{THE_REQUEST} \s/+index\.html[\s?] [NC]
+RewriteRule ^index\.html$ /home [R=301,L]
+RewriteCond %{THE_REQUEST} \s/+about\.html[\s?] [NC]
+RewriteRule ^about\.html$ /about-us [R=301,L]
+RewriteCond %{THE_REQUEST} \s/+[a-z0-9-]+\.html[\s?] [NC]
+RewriteRule ^([a-z0-9-]+)\.html$ /$1 [R=301,L]
+
+# Serve the real files for clean URLs.
+RewriteRule ^home$ index.html [END]
+RewriteRule ^about-us$ about.html [END]
+RewriteCond %{REQUEST_FILENAME}.html -f
+RewriteRule ^([a-z0-9-]+)$ $1.html [END]
+
 # Keep data files and the admin password file from being downloaded directly.
 <FilesMatch "^(config\.php|instruments\.json|site-content\.json|.*\.gs)$">
 Require all denied
