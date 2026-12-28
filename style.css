@@ -1650,13 +1650,6 @@ footer {
   max-width: 56ch;
 }
 
-/* ---------- Ad unit placement ---------- */
-.ad-section {
-  margin: 80px 0;
-  padding: 24px 0;
-  text-align: center;
-}
-
 /* ===== Admin login gate ===== */
 .admin-login {
   position: fixed;
@@ -2064,22 +2057,18 @@ footer {
 
 /* ---------- Ad units ---------- */
 .ad-section {
-  margin: 56px 0 0;
-  padding: 0 24px;
-  text-align: center;
+  margin: 0 0 104px;   /* same gap as your other sections */
 }
 .ad-section #frame {
-  position: static !important;
-  z-index: auto;
-  width: 100% !important;
-  margin: 0 auto;
+  position: static !important;   /* keeps the ad under the sticky nav */
 }
 .ad-section iframe {
-  width: 70% !important;
+  width: 100% !important;
   max-width: 728px;
-  height: auto !important;
-  display: block !important;
-  margin: 0 auto !important;
-  border: 0 !important;
+  height: 90px !important;
+}
+/* Contact: the ad is last, just above the footer */
+.contact-layout + .ad-section {
+  margin-bottom: 16px;
 }
 
