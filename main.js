@@ -1,8 +1,8 @@
 const PAGES = [
-  { href: "home", label: "Home" },
-  { href: "about-us", label: "About" },
-  { href: "team", label: "Team" },
-  { href: "contact", label: "Contact" },
+  { href: "index.html", label: "Home" },
+  { href: "about.html", label: "About" },
+  { href: "team.html", label: "Team" },
+  { href: "contact.html", label: "Contact" },
 ];
 
 function currentPage() {
@@ -21,7 +21,7 @@ function injectNav() {
   nav.className = "nav";
   nav.innerHTML = `
     <div class="nav-inner">
-      <a href="home" class="brand" aria-label="Meaning in Music home">
+      <a href="index.html" class="brand" aria-label="Meaning in Music home">
         <img class="brand-logo" src="logo.png" alt="Meaning in Music logo" />
         <span class="brand-name">
           <strong>Meaning in Music</strong>
@@ -29,7 +29,7 @@ function injectNav() {
       </a>
       <ul class="nav-links" id="navLinks">
         ${links}
-        <li><a href="apply" class="nav-cta-inline">Apply for lessons</a></li>
+        <li><a href="apply.html" class="nav-cta-inline">Apply for lessons</a></li>
       </ul>
       <button class="nav-burger" id="navBurger" aria-label="Toggle menu" aria-expanded="false">
         <span></span><span></span><span></span>
