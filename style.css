@@ -1650,6 +1650,12 @@ footer {
   max-width: 56ch;
 }
 
+/* ---------- Ad unit placement ---------- */
+.ad-section {
+  margin: 48px 0;
+  text-align: center;
+}
+
 /* ===== Admin login gate ===== */
 .admin-login {
   position: fixed;
@@ -2053,5 +2059,26 @@ footer {
   font-size: 0.92rem;
   font-weight: 600;
   color: var(--ink) !important;
+}
+
+/* ---------- Ad units ---------- */
+.ad-section {
+  margin: 56px 0 0;
+  padding: 0 24px;
+  text-align: center;
+}
+.ad-section #frame {
+  position: static !important;
+  z-index: auto;
+  width: 100% !important;
+  margin: 0 auto;
+}
+.ad-section iframe {
+  width: 70% !important;
+  max-width: 728px;
+  height: auto !important;
+  display: block !important;
+  margin: 0 auto !important;
+  border: 0 !important;
 }
 
